@@ -4,8 +4,9 @@
 
 ## Состав
 
+- **[`tech-article-writer`](skills/tech-article-writer/SKILL.md)** - написание, бережная редактура и ревью технических и инженерных статей для Confluence / Wiki, техноблогов и Хабра (архитектурные обзоры, инженерные кейсы и оптимизации, сравнения решений RFC). Объединяет практики блогов Sentry и DevRel, Clarity, инфостиль и калибровку объёма (`S / M / L`) под фактуру.
 - **[`runbook-writer`](skills/runbook-writer/SKILL.md)** - написание и редактура инженерных ранбуков (runbooks), пошаговых операционных инструкций (SOP), руководств по траблшутингу и шпаргалок для Confluence / Wiki и Markdown. Объединяет авиационный подход к процедурам (ASD-STE100 / Human Factors), УТР по ГОСТ Р 58049-2017 и очистку от AI-штампов.
-- **[`youtrack-task-writer`](skills/youtrack-task-writer/SKILL.md)** - превращение свободных заметок, переписки, логов и ТЗ в лаконичные, проверяемые инженерные задачи для YouTrack без канцелярита.
+- **[`youtrack-task-writer`](skills/youtrack-task-writer/SKILL.md)** - превращение свободных заметок, переписки, логов и ТЗ в лаконичные, проверяемые инженерные задачи для YouTrack без канцелярита (с правилами Human Factors и УТР для шагов чеклиста).
 
 ## Установка через `npx skills`
 
@@ -18,6 +19,7 @@ npx skills add badbadtrip/agent-skills -g --all
 Установить конкретный скилл глобально:
 
 ```bash
+npx skills add badbadtrip/agent-skills@tech-article-writer -g -y
 npx skills add badbadtrip/agent-skills@runbook-writer -g -y
 npx skills add badbadtrip/agent-skills@youtrack-task-writer -g -y
 ```
@@ -25,7 +27,7 @@ npx skills add badbadtrip/agent-skills@youtrack-task-writer -g -y
 Установить только в текущий проект:
 
 ```bash
-npx skills add badbadtrip/agent-skills --skill runbook-writer -y
+npx skills add badbadtrip/agent-skills --skill tech-article-writer -y
 ```
 
 ## Обновление
